@@ -1,0 +1,47 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 2,
+  "settings": {
+    "appearanceTools": true,
+    "layout": {
+      "contentSize": "800px",
+      "wideSize": "1180px"
+    },
+    "color": {
+      "palette": [
+        { "slug": "violet-deep", "color": "#4C1D95", "name": "Violet profond" },
+        { "slug": "purple-vivid", "color": "#9333EA", "name": "Violet lumineux" },
+        { "slug": "pink-bright", "color": "#EC4899", "name": "Rose vif" },
+        { "slug": "orange-primary", "color": "#F97316", "name": "Orange Lynxhub" },
+        { "slug": "amber-glow", "color": "#FBBF24", "name": "Ambre doré" },
+        { "slug": "orange-deep", "color": "#EA580C", "name": "Orange intense" },
+        { "slug": "white", "color": "#FFFFFF", "name": "Blanc" },
+        { "slug": "slate-dark", "color": "#1F2937", "name": "Ardoise foncée" }
+      ],
+      "gradients": [
+        {
+          "slug": "lynxhub-violet-pink",
+          "gradient": "linear-gradient(145deg, #3B0764 0%, #4C1D95 22%, #9333EA 58%, #EC4899 100%)",
+          "name": "Dégradé Lynxhub Violet → Rose"
+        },
+        {
+          "slug": "lynxhub-orange",
+          "gradient": "linear-gradient(135deg, #F97316 0%, #FBBF24 50%, #EA580C 100%)",
+          "name": "Dégradé Orange Lynxhub"
+        }
+      ]
+    },
+    "typography": {
+      "fontFamilies": [
+        {
+          "fontFamily": "\"Inter\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, sans-serif",
+          "slug": "system-sans",
+          "name": "Moderne Sans-Serif"
+        }
+      ]
+    },
+    "border": {
+      "radius": true
+    }
+  }
+}

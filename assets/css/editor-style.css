@@ -1,0 +1,19 @@
+/* Gutenberg Editor Styles for Lynxhub Theme */
+.editor-styles-wrapper {
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.65;
+}
+
+.editor-styles-wrapper .wp-block-quote {
+  border-left: 4px solid #F97316;
+  padding: 1rem 1.25rem;
+  border-radius: 0 14px 14px 0;
+  background: rgba(76, 29, 149, 0.06);
+}
+
+.editor-styles-wrapper .wp-block-button__link {
+  border-radius: 9999px;
+  background: linear-gradient(135deg, #F97316 0%, #FBBF24 50%, #EA580C 100%);
+  color: #FFFFFF;
+  font-weight: 600;
+}
