@@ -3,8 +3,8 @@ Theme Name: Lynxhub Theme
 Theme URI: https://lynxhub.cloud
 Author: Lynxhub
 Author URI: https://lynxhub.cloud
-Description: Thème WordPress moderne, rapide, sécurisé et Gutenberg natif pour Lynxhub : dégradé global violet-rose, cartes glassmorphism arrondies avec bordures dégradées orange, menu sticky flouté et bascule Clair/Sombre.
-Version: 1.0.0
+Description: Thème WordPress moderne, rapide, sécurisé et Gutenberg natif pour Lynxhub : dégradé global violet-rose, Hero avec image de fond personnalisable, sections modulables compatibles Rakkor, cartes glassmorphism arrondies avec bordures dégradées orange, menu sticky flouté et bascule Clair/Sombre.
+Version: 1.1.0
 Requires at least: 6.2
 Tested up to: 6.7
 Requires PHP: 8.0
@@ -503,6 +503,63 @@ body.admin-bar .lh-header {
 .lh-hero__card {
   padding: clamp(2rem, 5vw, 3.75rem);
   text-align: center;
+  overflow: hidden;
+}
+
+.lh-hero__inner {
+  position: relative;
+  z-index: 3;
+}
+
+.lh-hero__card.has-bg-image {
+  background-size: cover;
+  background-position: var(--lh-hero-bg-pos, center center);
+  background-repeat: no-repeat;
+}
+
+.lh-hero__card.has-bg-image::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: linear-gradient(
+    145deg,
+    rgba(24, 10, 52, var(--lh-hero-overlay, 0.55)) 0%,
+    rgba(76, 29, 149, var(--lh-hero-overlay, 0.55)) 60%,
+    rgba(15, 8, 34, var(--lh-hero-overlay, 0.55)) 100%
+  );
+  z-index: 1;
+  pointer-events: none;
+}
+
+/* Guarantee crisp contrast over Hero background image in both Dark and Light modes */
+.lh-hero__card.has-bg-image .lh-hero__title {
+  color: #FFFFFF;
+  text-shadow: 0 2px 18px rgba(0, 0, 0, 0.35);
+}
+
+.lh-hero__card.has-bg-image .lh-hero__desc {
+  color: #F1F5F9;
+}
+
+.lh-hero__card.has-bg-image .lh-eyebrow {
+  background: rgba(15, 10, 32, 0.55);
+  color: #FDE68A;
+  backdrop-filter: blur(8px);
+}
+
+.lh-hero__card.has-bg-image .lh-btn--glass {
+  background: rgba(255, 255, 255, 0.16);
+  color: #FFFFFF;
+  border-color: rgba(255, 255, 255, 0.35);
+}
+
+.lh-rakkor-sections {
+  padding: 0.75rem 0 1.5rem;
+}
+
+.lh-rakkor-page-wrap {
+  padding: clamp(1.5rem, 4vw, 2.75rem) 0 4rem;
 }
 
 .lh-hero__title {
