@@ -9,7 +9,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'LYNXHUB_THEME_VERSION', '1.3.0' );
+define( 'LYNXHUB_THEME_VERSION', '1.3.1' );
 
 /**
  * Set up theme defaults and register support for various WordPress features.
@@ -587,3 +587,7 @@ function lynxhub_excerpt_length( $length ) {
 	return 22;
 }
 add_filter( 'excerpt_length', 'lynxhub_excerpt_length', 999 );
+
+// Autorise les balises HTML (liens, gras, etc.) dans la description des catégories/taxonomies.
+remove_filter( 'pre_term_description', 'wp_filter_kses' );
+remove_filter( 'term_description', 'wp_kses_data' );
